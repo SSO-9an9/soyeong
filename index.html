@@ -15,14 +15,20 @@
             <model-viewer
                 class="vrContent"
                 style="width:100vw;height:150vw;max-width:95%;"
-                src="Untitled.glb"
-                ios-src="Untitled.usdz"
+                src="20261333박소영.glb"
+                ios-src="20261333박소영.usdz"
                 alt=""
                 shadow-intensity="0.1"
                 exposure=".7"
                 camera-controls
+                camera-orbit="0deg 75deg 450%"
+                min-camera-orbit="-45deg 35deg 350%"
+                max-camera-orbit="45deg 85deg 700%"
+                camera-target="0m 0.5m 0m"
+                field-of-view="45deg"
                 environment-image="ARbackground.jpg"
                 auto-rotate
+                autoplay
                 ar>
                 <input type="image" src="vr.png" slot="ar-button" style="border: none; position: absolute; bottom:3vw;right:2vw;"/>
             </model-viewer>
